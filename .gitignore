@@ -1,0 +1,16 @@
+# Build directories
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+
+# Binaries / executables
+*.exe
+*.o
+*.obj
+*.log
+
+# IDE / OS files
+.idea/
+.vscode/
+.DS_Store
